@@ -52,6 +52,10 @@ export { ITHelpdesk } from './careers/ITHelpdesk';
 export { SecurityEngineer } from './careers/SecurityEngineer';
 export { CloudEngineer } from './careers/CloudEngineer';
 
+// Entity pages
+export { Thailand } from './entities/Thailand';
+export { Cambodia } from './entities/Cambodia';
+
 // Misc pages
 export { CaseStudyAWS } from './CaseStudyAWS';
 export { SolutionsServices } from './SolutionsServices';

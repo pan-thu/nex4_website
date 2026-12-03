@@ -51,4 +51,5 @@ export interface Stat {
 
 export * from './service';
 export * from './career';
+export * from './entity';
 export * from './blog';

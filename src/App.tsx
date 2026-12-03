@@ -44,6 +44,8 @@ import {
   ITHelpdesk,
   SecurityEngineer,
   CloudEngineer,
+  Thailand,
+  Cambodia,
   CaseStudyAWS,
   SolutionsServices,
 } from '@/pages';
@@ -112,6 +114,10 @@ function App() {
           <Route path="/careers/it-helpdesk" element={<ITHelpdesk />} />
           <Route path="/careers/security-engineer-i" element={<SecurityEngineer />} />
           <Route path="/careers/clo" element={<CloudEngineer />} />
+
+          {/* Entity pages */}
+          <Route path="/th" element={<Thailand />} />
+          <Route path="/kh" element={<Cambodia />} />
 
           {/* Misc pages */}
           <Route

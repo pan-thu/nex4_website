@@ -110,6 +110,8 @@ export const NAV_LINKS: NavLink[] = [
     simpleDropdown: [
       { label: 'NEXSA', href: 'https://nexsa.nex4.net/', external: true },
       { label: 'Japan', href: 'https://www.nex4.jp/', external: true },
+      { label: 'Thailand', href: '/th' },
+      { label: 'Cambodia', href: '/kh' },
     ],
   },
 ];
