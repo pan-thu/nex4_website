@@ -7,7 +7,7 @@ export const thailandData: EntityPageData = {
   tagline: 'Local Presence. Regional Capability.',
   taglineHighlight: 'Technology Delivery.',
   description: [
-    'NEX4 Thailand supports commercial and vendor coordination, project delivery, and technology services in Thailand and across the region.',
+    'NEX4 Thailand supports vendor coordination, project delivery, and technology services in Thailand and across the region.',
     'NEX4 operates through registered entities and regional offices, combining local coordination with regional technology and engineering capabilities across Asia.',
   ],
   image: '/images/services/network-services-1024x474-1-e1580120245334.jpg',
@@ -32,9 +32,9 @@ export const thailandData: EntityPageData = {
     items: [
       {
         icon: 'coordination',
-        title: 'Commercial & Vendor Coordination',
+        title: 'Vendor Coordination',
         description:
-          'A local point of contact for commercial matters and for working with technology vendors.',
+          'A local point of contact for working with technology vendors.',
       },
       {
         icon: 'project-delivery',
